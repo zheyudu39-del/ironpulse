@@ -1,0 +1,31 @@
+<RCC>
+    <!-- qrc 内的相对路径以本文件所在目录（qml/）为基准。
+         prefix="/" 让资源路径等于物理相对路径，保证相对 import 可解析。 -->
+    <qresource prefix="/">
+        <file>Main.qml</file>
+        <file>pages/OverviewPage.qml</file>
+        <file>pages/DevicesPage.qml</file>
+        <file>pages/DeviceDetailPage.qml</file>
+        <file>pages/HistoryPage.qml</file>
+        <file>pages/DashboardPage.qml</file>
+        <file>pages/AlarmsPage.qml</file>
+        <file>pages/WorkOrdersPage.qml</file>
+        <file>pages/SettingsPage.qml</file>
+    </qresource>
+
+    <!-- 组件库与主题：资源根挂在 /qml 下，
+         于是 qrc:/qml/IronPulse/Theme 对应 import IronPulse.Theme 1.0 -->
+    <qresource prefix="/qml">
+        <file>IronPulse/Theme/qmldir</file>
+        <file>IronPulse/Theme/Theme.qml</file>
+        <file>IronPulse/Components/qmldir</file>
+        <file>IronPulse/Components/StatusPill.qml</file>
+        <file>IronPulse/Components/MetricCard.qml</file>
+        <file>IronPulse/Components/SectionPanel.qml</file>
+        <file>IronPulse/Components/InfoRow.qml</file>
+        <file>IronPulse/Components/AppButton.qml</file>
+        <file>IronPulse/Components/EmptyState.qml</file>
+        <file>IronPulse/Components/Sparkline.qml</file>
+        <file>IronPulse/Components/DashboardTile.qml</file>
+    </qresource>
+</RCC>

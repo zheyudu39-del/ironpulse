@@ -1,0 +1,13 @@
+build/
+build-*/
+out/
+dist/
+.vs/
+.vscode/
+CMakeUserPresets.json
+config.ini
+*.user
+*.user.*
+*.log
+*.1
+*.dmp

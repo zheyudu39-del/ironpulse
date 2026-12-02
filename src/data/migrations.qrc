@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/migrations">
+        <file alias="0001_init.sql">../../sql/0001_init.sql</file>
+        <file alias="0002_sample_covering_index.sql">../../sql/0002_sample_covering_index.sql</file>
+        <file alias="0003_dashboard.sql">../../sql/0003_dashboard.sql</file>
+        <file alias="0004_alarm_rules.sql">../../sql/0004_alarm_rules.sql</file>
+        <file alias="0005_alarm_constraint_fix.sql">../../sql/0005_alarm_constraint_fix.sql</file>
+        <file alias="0006_alarm_rule_tuning.sql">../../sql/0006_alarm_rule_tuning.sql</file>
+        <file alias="0007_notify_triggers.sql">../../sql/0007_notify_triggers.sql</file>
+    </qresource>
+</RCC>
